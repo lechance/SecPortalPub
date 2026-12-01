@@ -42,7 +42,7 @@ sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo system
 获取授权：
 
 1. 登录后台「**系统配置 → 产品授权**」，复制**机器指纹**（形如 `00B6-AC5C-B24C-C06F`）；
-2. 通过下方微信联系，说明用途与所需版本；
+2. 通过下方联系，说明用途与所需版本；
 3. 收到授权码（`ON1.…`）后在同一页粘贴激活，立即生效。
 
 <img src="123.png" alt="联系二维码" width="260">
