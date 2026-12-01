@@ -45,7 +45,7 @@ sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo system
 2. 通过下方微信联系，说明用途与所需版本；
 3. 收到授权码（`ON1.…`）后在同一页粘贴激活，立即生效。
 
-<img src="wechat-zhang.png" alt="微信联系二维码" width="260">
+<img src="123.png" alt="联系二维码" width="260">
 
 ## 问题反馈
 
