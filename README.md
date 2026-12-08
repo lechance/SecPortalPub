@@ -7,11 +7,11 @@ SecPortal 是一个自带 **RADIUS 服务器**的无线访客认证（Captive Po
 ## 下载
 
 1. 前往 [Releases](https://github.com/lechance/SecPortalPub/releases) 下载最新版
-   `secportal-1.4.1-linux-x64.tar.gz`（当前版本 `1.4.1`，约 62.2 MB）；
+   `secportal-1.5.0-linux-x64.tar.gz`（当前版本 `1.5.0`，约 62.2 MB）；
 2. 核对 sha256 —— 本版校验值：
 
    ```
-   3985bb0cf1a8048ae55bbfd9cee1a7f316411fa039ae2f737d80993fb4f9de7a
+   0458a283ff94757aa98748589a85eaf8d29f8c2158f1b81c3100136259b94891
    ```
 
    （每个 Release 说明页也会给出同样的值。）
@@ -21,7 +21,7 @@ SecPortal 是一个自带 **RADIUS 服务器**的无线访客认证（Captive Po
 按 [INSTALL.md](./INSTALL.md) 操作，四个步骤：
 
 ```bash
-tar xzf secportal-1.4.1-linux-x64.tar.gz && cd secportal-1.4.1-linux-x64
+tar xzf secportal-1.5.0-linux-x64.tar.gz && cd secportal-1.5.0-linux-x64
 sha256sum -c MANIFEST.sha256                 # 包内文件完整性
 sudo rsync -a ./ /opt/secportal/             # 落地（详见文档，含建用户与改属主）
 sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo systemctl enable --now secportal
@@ -52,5 +52,5 @@ sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo system
 安装或认证异常请附上以下信息通过微信反馈：
 
 - 版本 / 构建号：后台「系统配置 → 系统信息 → 运行环境 · 软件版本」，或 `GET /api/public/health`
-  返回的 `build` 字段（如 `1.4.1+g<短提交>`，`.dirty` 表示含未提交改动）；
+  返回的 `build` 字段（如 `1.5.0+g<短提交>`，`.dirty` 表示含未提交改动）；
 - 日志片段：`journalctl -u secportal -n 200 --no-pager`。
