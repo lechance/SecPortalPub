@@ -7,11 +7,11 @@ SecPortal 是一个自带 **RADIUS 服务器**的无线访客认证（Captive Po
 ## 下载
 
 1. 前往 [Releases](https://github.com/lechance/SecPortalPub/releases) 下载最新版
-   `secportal-1.4.0-linux-x64.tar.gz`（当前版本 `1.4.0`，约 62.2 MB）；
+   `secportal-1.4.1-linux-x64.tar.gz`（当前版本 `1.4.1`，约 62.2 MB）；
 2. 核对 sha256 —— 本版校验值：
 
    ```
-   20f23f4b87a94cbd599e4d5d63875e7ea6a91f524488bc5ed71704ad6a154e07
+   3985bb0cf1a8048ae55bbfd9cee1a7f316411fa039ae2f737d80993fb4f9de7a
    ```
 
    （每个 Release 说明页也会给出同样的值。）
@@ -21,7 +21,7 @@ SecPortal 是一个自带 **RADIUS 服务器**的无线访客认证（Captive Po
 按 [INSTALL.md](./INSTALL.md) 操作，四个步骤：
 
 ```bash
-tar xzf secportal-1.4.0-linux-x64.tar.gz && cd secportal-1.4.0-linux-x64
+tar xzf secportal-1.4.1-linux-x64.tar.gz && cd secportal-1.4.1-linux-x64
 sha256sum -c MANIFEST.sha256                 # 包内文件完整性
 sudo rsync -a ./ /opt/secportal/             # 落地（详见文档，含建用户与改属主）
 sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo systemctl enable --now secportal
@@ -42,15 +42,15 @@ sudo install -m 644 deploy/secportal.service /etc/systemd/system/ && sudo system
 获取授权：
 
 1. 登录后台「**系统配置 → 产品授权**」，复制**机器指纹**（形如 `00B6-AC5C-B24C-C06F`）；
-2. 通过下方联系，说明用途与所需版本；
+2. 通过下方微信联系，说明用途与所需版本；
 3. 收到授权码（`ON1.…`）后在同一页粘贴激活，立即生效。
 
-<img src="123.png" alt="联系二维码" width="260">
+<img src="wechat-zhang.png" alt="微信联系二维码" width="260">
 
 ## 问题反馈
 
 安装或认证异常请附上以下信息通过微信反馈：
 
 - 版本 / 构建号：后台「系统配置 → 系统信息 → 运行环境 · 软件版本」，或 `GET /api/public/health`
-  返回的 `build` 字段（如 `1.4.0+g<短提交>`，`.dirty` 表示含未提交改动）；
+  返回的 `build` 字段（如 `1.4.1+g<短提交>`，`.dirty` 表示含未提交改动）；
 - 日志片段：`journalctl -u secportal -n 200 --no-pager`。
